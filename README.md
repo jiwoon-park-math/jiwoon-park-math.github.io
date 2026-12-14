@@ -60,8 +60,8 @@ I work with [renormalisation group](https://en.wikipedia.org/wiki/Renormalizatio
 
 ## Public Projects
 
-- [Lattice gauge theory and the Standard Model](https://doi.org/10.5281/zenodo.25181825)
-  - [Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge](https://github.com/jiwoonGit/standard_model/blob/v1.0.1/)
+- [Lattice gauge theory and the Standard Model](https://github.com/jiwoonGit/standard_model)
+  - [Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge](https://github.com/jiwoonGit/standard_model)
     - On a fixed twisted four-torus, at fixed weak bare charge and prescribed positive renormalised electron mass, the renormalised charge vanishes as the lattice spacing tends to zero. The smeared field strength and the spinor in the averaged-path gauge converge in joint moments to independent free Maxwell and massive Dirac fields.
 
 - [Ising and lattice φ⁴ models](https://github.com/jiwoonGit/jiwoon_math) [![DOI](https://zenodo.org/badge/1449114649.svg)](https://doi.org/10.5281/zenodo.24167641)
