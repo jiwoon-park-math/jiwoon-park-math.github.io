@@ -8,7 +8,7 @@
 
 # Jiwoon Park / 박지운
 
-I am currently serving my mandatory military duty.
+I will be joining the Department of Mathematics, Princeton University, as a postodc in January 2027.
 
 <!-- %: - I am currently serving my mandatory military duty as a mathematics instructor at the Republic of Korea Air Force Academy.
 
@@ -16,7 +16,9 @@ I am currently serving my mandatory military duty.
 
 ## Background
 
-I attained a Ph.D. degree in mathematics at the [University of Cambridge](https://www.cam.ac.uk). My advisor was [Roland Bauerschmidt](https://cims.nyu.edu/~bauerschmidt/).
+I attained a Ph.D. degree in mathematics at the [University of Cambridge](https://www.cam.ac.uk) in 2023. My advisor was [Roland Bauerschmidt](https://cims.nyu.edu/~bauerschmidt/).
+
+From August 2023 to November 2026, I served my mandatory military duty.
 
 - Here is a link to my thesis: [Two-Dimensional Discrete Gaussian Model at High Temperature](https://www.repository.cam.ac.uk/items/11ecd706-f552-4cb2-a331-1b351ccb38f1)
 
@@ -82,6 +84,9 @@ I work with [renormalisation group](https://en.wikipedia.org/wiki/Renormalizatio
 
 ## Talks
 
+- [Probability Workshop in Korea: Winter 2026/2027](https://fomas.kr/ko/events/2026-12-16-south-korea-9fvc/), December 2026
+- [Postech probability seminar](https://math.postech.ac.kr/bbs/board.php?bo_table=m07_01&year=2026&month=10&wr_id=727&sc_no=), November 2026
+- [KMS 80th Anniversary conference](https://www.kms.or.kr/conference/meet/program/session.html?period=91&session_detail=900), Contributed talk in the session "Probabilistic Perspective on Equilibrium and Nonequilibrium Statistical Mechanics", June 2026
 - [UBC Probability seminar](https://secure.math.ubc.ca/Links/ProbSeminar), [UBC](https://secure.math.ubc.ca/Links/Probability/), January 2026
 - [Rigorous Statistical Mechanics and  Related Topics](https://sites.google.com/view/rigo-stat-phys-2025/home), [RIMS](https://www.kurims.kyoto-u.ac.jp/en/index.html), November 2025, [slides](https://jiwoon-park-math.github.io/resources/RIMS2025.pdf)
 - [NYU Shanghai Probability Seminar](https://research.shanghai.nyu.edu/centers-and-institutes/math/events/probability-seminar-series-fall-2025), November 2025
