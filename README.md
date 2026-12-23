@@ -64,6 +64,7 @@ I work with [renormalisation group](https://en.wikipedia.org/wiki/Renormalizatio
 
 - [Lattice gauge theory and the Standard Model](https://github.com/jiwoonGit/standard_model)
   - [A fixed-resolution continuum limit for an electroweak model with colour on the four-torus](https://github.com/jiwoonGit/standard_model/tree/main/EWc)
+    - The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. The paper studies how colour affects the Higgs quartic coupling through the top quark, even though the Higgs carries no colour. 
   - [Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge](https://github.com/jiwoonGit/standard_model)
     - On a fixed twisted four-torus, at fixed weak bare charge and prescribed positive renormalised electron mass, the renormalised charge vanishes as the lattice spacing tends to zero. The smeared field strength and the spinor in the averaged-path gauge converge in joint moments to independent free Maxwell and massive Dirac fields.
 
